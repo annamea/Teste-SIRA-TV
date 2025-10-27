@@ -67,6 +67,9 @@ function exibirReservas() {
         localStorage.setItem('reservas', JSON.stringify(reservas));
         // Re-renderiza as reservas
         exibirReservas();
+         
+        //mensagem de confirmação
+         alert('Reserva cancelada com sucesso!');
 
       // 🔁 Atualiza os horários disponíveis no Booking (se o script do Booking estiver carregado)
       if (typeof gerarHorarios === 'function') {
@@ -83,4 +86,5 @@ function exibirReservas() {
    ╚════════════════════════════════════════════════════════════════╝
 */
 exibirReservas();
+
 
